@@ -90,6 +90,7 @@ The following acronyms are allowed and should never be spelled out. Always use t
 - AI (Artificial Intelligence)
 - CI (Continuous Integration)
 - CD (Continuous Deployment)
+- CLI (Command-Line Interface)
 - UTC (Coordinated Universal Time)
 - CRS (Coordinate Reference System)
 - GDAL (Geospatial Data Abstraction Library)
