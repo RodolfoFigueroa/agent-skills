@@ -98,6 +98,7 @@ The following acronyms are allowed and should never be spelled out. Always use t
 - GIS (Geographic Information System)
 - HTTP (Hypertext Transfer Protocol)
 - HTTPS (Hypertext Transfer Protocol Secure)
+- I/O (Input/Output)
 - IPC (Interprocess Communication)
 - JSON (JavaScript Object Notation)
 - LLM (Large Language Model)
@@ -106,8 +107,10 @@ The following acronyms are allowed and should never be spelled out. Always use t
 - SDK (Software Development Kit)
 - SQL (Structured Query Language)
 - SRID (Spatial Reference System Identifier)
+- TLS (Transport Layer Security)
 - TOML (Tom's Obvious Minimal Language)
 - UTC (Coordinated Universal Time)
+- WGS84 (World Geodetic System 1984)
 - WKT (Well-known Text) 
 - WKB (Well-known Binary)
 
