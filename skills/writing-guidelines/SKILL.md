@@ -107,6 +107,7 @@ The following acronyms are allowed and should never be spelled out. Always use t
 - SDK (Software Development Kit)
 - SQL (Structured Query Language)
 - SRID (Spatial Reference System Identifier)
+- TCP (Transmission Control Protocol)
 - TLS (Transport Layer Security)
 - TOML (Tom's Obvious Minimal Language)
 - UTC (Coordinated Universal Time)
