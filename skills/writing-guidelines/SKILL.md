@@ -102,8 +102,10 @@ The following acronyms are allowed and should never be spelled out. Always use t
 - REST (Representational State Transfer)
 - SDK (Software Development Kit)
 - SQL (Structured Query Language)
-- (WKT) Well-known Text 
-- (WKB) Well-known Binary
+- TOML (Tom's Obvious Minimal Language)
+- UTC (Coordinated Universal Time)
+- WKT (Well-known Text) 
+- WKB (Well-known Binary)
 
 ### Lists
 
